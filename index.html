@@ -123,10 +123,10 @@
       color: var(--white);
     }
 
-    /* Hero Section */
+    /* Hero Section using assets/Background.png */
     .hero {
       background: linear-gradient(rgba(10, 37, 64, 0.82), rgba(17, 17, 17, 0.85)), 
-                  url('https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+                  url('assets/Background.png') center/cover no-repeat;
       color: var(--white);
       padding: 140px 0;
       text-align: left;
@@ -206,8 +206,10 @@
 
     .about-image img {
       width: 100%;
+      height: auto;
       border-radius: 6px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      object-fit: cover;
     }
 
     /* Services Section */
@@ -351,7 +353,7 @@
     @media (max-width: 768px) {
       .top-bar { display: none; }
       .about-grid, .contact-grid { grid-template-columns: 1fr; }
-      nav ul { display: none; } /* Simplified for single-page boilerplate */
+      nav ul { display: none; }
       .hero h1 { font-size: 2rem; }
     }
   </style>
@@ -362,11 +364,11 @@
   <div class="top-bar">
     <div class="container">
       <div class="info">
-        <span><i class="fa-solid fa-envelope"></i> info@highseasenergy.com</span>
-        <span><i class="fa-solid fa-phone"></i> +971 4 000 0000</span>
+        <span><i class="fa-solid fa-envelope"></i> info@highseaenergy.com</span>
+        <span><i class="fa-solid fa-phone"></i> +971 50 786 2997</span>
       </div>
       <div class="location">
-        <span><i class="fa-solid fa-location-dot"></i> United Arab Emirates</span>
+        <span><i class="fa-solid fa-location-dot"></i> Hamriyah Free Zone, Sharjah, UAE</span>
       </div>
     </div>
   </div>
@@ -375,8 +377,8 @@
   <header>
     <div class="container nav-container">
       <a href="#" class="logo-container">
-        <!-- Uses the provided company logo image file -->
-        <img src="HIGH SEAS LOGO.PNG" alt="High Seas Energy FZE Logo">
+        <!-- Logo file in assets folder -->
+        <img src="assets/HIGH SEAS LOGO.PNG" alt="High Seas Energy FZE Logo">
       </a>
       <nav>
         <ul>
@@ -417,12 +419,13 @@
           <div class="about-highlights">
             <div class="highlight-item"><i class="fa-solid fa-circle-check"></i> Quality Assurance</div>
             <div class="highlight-item"><i class="fa-solid fa-circle-check"></i> Timely Delivery</div>
-            <div class="highlight-item"><i class="fa-solid fa-circle-check"></i> IMO 2020 Compliant</div>
+            <div class="highlight-item"><i class="fa-solid fa-circle-check"></i> IMO Compliant</div>
             <div class="highlight-item"><i class="fa-solid fa-circle-check"></i> 24/7 Support</div>
           </div>
         </div>
         <div class="about-image">
-          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Bunker Supply Tanker">
+          <!-- Uses assets/About.png -->
+          <img src="assets/About.png" alt="High Seas Energy Vessel Operations">
         </div>
       </div>
     </div>
@@ -500,15 +503,21 @@
           <br>
           <div>
             <i class="fa-solid fa-location-dot"></i>
-            <p><strong>High Seas Energy FZE</strong><br>Free Zone Establishment<br>United Arab Emirates</p>
+            <p>
+              <strong>HIGH SEAS ENERGY FZE</strong><br>
+              Leased Office Bldg<br>
+              Office No. 6G-31<br>
+              Hamriyah Free Zone<br>
+              Sharjah, United Arab Emirates
+            </p>
           </div>
           <div>
             <i class="fa-solid fa-envelope"></i>
-            <p><strong>Email Us:</strong><br>info@highseasenergy.com<br>bunkers@highseasenergy.com</p>
+            <p><strong>Email Us:</strong><br>info@highseaenergy.com</p>
           </div>
           <div>
             <i class="fa-solid fa-phone"></i>
-            <p><strong>Call Us:</strong><br>+971 4 000 0000</p>
+            <p><strong>Call Us:</strong><br>+971 50 786 2997</p>
           </div>
         </div>
         <div class="contact-form">
